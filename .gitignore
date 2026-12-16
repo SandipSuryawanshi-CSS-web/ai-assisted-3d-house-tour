@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test-results/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+
+# Client drawings and models never belong in this repository
+input/
+private-assets/
+*.dwg
+*.dxf

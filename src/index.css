@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --color-brand: #d97706;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  @apply text-stone-900 antialiased;
+  overscroll-behavior: none;
+}
+canvas {
+  outline: none;
+}
+.scroll-thin {
+  scrollbar-width: thin;
+}
+input[type='range'] {
+  accent-color: #d97706;
+}
